@@ -20,8 +20,6 @@ public class HelloApplication {
   public ResponseEntity<String> welcome() {
     String body = """
         <h1>Welcome to Spring boot</h1>
-        <p>Made by <a href='https://learnaws.io'>LearnAWS.io</a>
-        """;
     return ResponseEntity.ok().header("Content-Type", "text/html").body(body);
   }
 
